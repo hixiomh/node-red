@@ -48,7 +48,7 @@
         "passport-http-bearer":"1.0.1",
         "passport-oauth2-client-password":"0.1.2",
         "raw-body":"2.1.6",
-        "semver": "5.1.0",
+        "semver": "5.7.2",
         "sentiment":"1.0.6",
         "uglify-js":"2.6.2",
         "when": "3.7.7",
